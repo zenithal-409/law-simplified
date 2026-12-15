@@ -4,12 +4,12 @@
 
 **Plain-English guides to Indian law — what your rights are and what to do next.**
 
-[![Live site](https://img.shields.io/badge/live-site-2ea44f?logo=githubpages&logoColor=white)](https://adineo-cmd.github.io/law-simplified/)
+[![Live site](https://img.shields.io/badge/live-site-2ea44f?logo=githubpages&logoColor=white)](https://zenithal-409.github.io/law-simplified/)
 ![Astro](https://img.shields.io/badge/Astro-BC52EE?logo=astro&logoColor=white) ![MDX](https://img.shields.io/badge/MDX-1B1F24?logo=mdx&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/Actions-2088FF?logo=githubactions&logoColor=white)
 
-[![Stars](https://img.shields.io/github/stars/adineo-cmd/law-simplified?style=flat&logo=github&label=stars)](https://github.com/adineo-cmd/law-simplified/stargazers) [![Last commit](https://img.shields.io/github/last-commit/adineo-cmd/law-simplified?style=flat)](https://github.com/adineo-cmd/law-simplified/commits)
+[![Stars](https://img.shields.io/github/stars/zenithal-409/law-simplified?style=flat&logo=github&label=stars)](https://github.com/zenithal-409/law-simplified/stargazers) [![Last commit](https://img.shields.io/github/last-commit/zenithal-409/law-simplified?style=flat)](https://github.com/zenithal-409/law-simplified/commits)
 
-[Live site](https://adineo-cmd.github.io/law-simplified/) · [Quick start](#quick-start) · [How it works](#how-it-works) · [Features](#features)
+[Live site](https://zenithal-409.github.io/law-simplified/) · [Quick start](#quick-start) · [How it works](#how-it-works) · [Features](#features)
 
 </div>
 
@@ -84,7 +84,7 @@ public/             static assets
 Every push to `main` builds the site and deploys it to GitHub Pages
 through `.github/workflows/deploy.yml`:
 
-**https://adineo-cmd.github.io/law-simplified/**
+**https://zenithal-409.github.io/law-simplified/**
 
 The output is fully static — no server, no database, no runtime environment
 variables.
