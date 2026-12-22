@@ -22,7 +22,7 @@ const {
 } = Astro.props;
 
 const pageTitle = title ? `${title} — ${site.name}` : `${site.name} — ${site.tagline}`;
-const canonical = new URL(Astro.url.pathname, Astro.site ?? 'https://adineo-cmd.github.io/law-simplified');
+const canonical = new URL(Astro.url.pathname, Astro.site ?? 'https://zenithal-409.github.io/law-simplified');
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'WebSite',
@@ -41,7 +41,7 @@ const jsonLd = {
     <title>{pageTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
-    <meta name="theme-color" id="meta-theme" content="#f5efd9" />
+    <meta name="theme-color" id="meta-theme" content="#efefef" />
     <meta name="color-scheme" content="light dark" />
     {noindex && <meta name="robots" content="noindex, nofollow" />}
 
@@ -111,7 +111,7 @@ const jsonLd = {
       const meta = document.getElementById('meta-theme');
       const sync = () => {
         const dark = document.documentElement.dataset.theme === 'dark';
-        meta && meta.setAttribute('content', dark ? '#14130e' : '#f5efd9');
+        meta && meta.setAttribute('content', dark ? '#131313' : '#efefef');
         document.querySelectorAll('[data-theme-toggle] .ico-sun').forEach((el) => (el.style.display = dark ? 'block' : 'none'));
         document.querySelectorAll('[data-theme-toggle] .ico-moon').forEach((el) => (el.style.display = dark ? 'none' : 'block'));
       };

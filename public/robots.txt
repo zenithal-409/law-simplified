@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://adineo-cmd.github.io/law-simplified/sitemap-index.xml
+Sitemap: https://zenithal-409.github.io/law-simplified/sitemap-index.xml

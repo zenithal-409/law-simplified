@@ -17,8 +17,8 @@ export const topics: Topic[] = [
     short: 'Refunds, repairs, bad service',
     description:
       'When you paid for something and it did not work, did not arrive, or was not what was promised.',
-    color: '#1F3CFF',
-    wash: '#E7E9FF',
+    color: '#111111',
+    wash: '#ececec',
     icon: 'bag',
   },
   {
@@ -27,8 +27,8 @@ export const topics: Topic[] = [
     short: 'Rent, deposits, landlords',
     description:
       'The agreement, the deposit, the deductions, and the moment your landlord stops replying.',
-    color: '#E5482F',
-    wash: '#FFE5DE',
+    color: '#2b2b2b',
+    wash: '#ececec',
     icon: 'home',
   },
   {
@@ -37,8 +37,8 @@ export const topics: Topic[] = [
     short: 'Wages, notice, workplace rights',
     description:
       'Late salaries, unpaid dues, unsafe workplaces, and the paper trail that makes a complaint possible.',
-    color: '#1F6B4A',
-    wash: '#E0F0E7',
+    color: '#3a3a3a',
+    wash: '#ededed',
     icon: 'briefcase',
   },
   {
@@ -47,8 +47,8 @@ export const topics: Topic[] = [
     short: 'Fraud, accounts, online harm',
     description:
       'The first hour after a scam, the evidence to preserve, and the complaint that gets a number.',
-    color: '#7A3FD1',
-    wash: '#EFE4FF',
+    color: '#494949',
+    wash: '#eaeaea',
     icon: 'signal',
   },
   {
@@ -57,8 +57,8 @@ export const topics: Topic[] = [
     short: 'Police, RTI, legal aid',
     description:
       'The state is supposed to answer. Here is how to ask, complain, and get a lawyer when you cannot afford one.',
-    color: '#B36B00',
-    wash: '#FFF0CC',
+    color: '#585858',
+    wash: '#f2f2f2',
     icon: 'flag',
   },
   {
@@ -67,8 +67,8 @@ export const topics: Topic[] = [
     short: 'Marriage, maintenance, safety at home',
     description:
       'When home is the problem: maintenance, protection orders, divorce, and the money the law says a household owes its own.',
-    color: '#C2417A',
-    wash: '#FBE3EE',
+    color: '#666666',
+    wash: '#ebebeb',
     icon: 'heart',
   },
   {
@@ -77,8 +77,8 @@ export const topics: Topic[] = [
     short: 'Loans, recovery agents, credit reports',
     description:
       'The loan you took, the agents who call, the credit score that follows you — and the notices that come before a recovery.',
-    color: '#0E7490',
-    wash: '#DFF3F7',
+    color: '#6e6e6e',
+    wash: '#e9e9e9',
     icon: 'coins',
   },
 ];

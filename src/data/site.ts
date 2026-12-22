@@ -1,7 +1,7 @@
 export const site = {
   name: 'Law, Simplified.',
   shortName: 'Law, Simplified.',
-  url: 'https://adineo-cmd.github.io/law-simplified',
+  url: 'https://zenithal-409.github.io/law-simplified',
   description:
     'Plain-English guides to Indian law for renters, workers, consumers, and anyone who has ever been told to “read the agreement”.',
   tagline: 'The law, minus the legalese.',
